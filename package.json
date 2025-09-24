@@ -10,7 +10,7 @@
   "devDependencies": {
     "@crxjs/vite-plugin": "2.0.0-beta.21",
     "@headlessui/tailwindcss": "^0.2.0",
-    "@types/cookie": "^0.6.0",
+    "@types/cookie": "^1.0.0",
     "@types/humanize-duration": "^3.27.3",
     "@types/lodash-es": "^4.17.12",
     "@types/md5": "^2.3.5",
@@ -57,7 +57,7 @@
     "browser-image-compression": "^2.0.2",
     "clsx": "^2.0.0",
     "compare-versions": "^6.1.0",
-    "cookie": "^0.6.0",
+    "cookie": "^1.0.2",
     "dayjs": "^1.11.10",
     "eventsource-parser": "^1.1.1",
     "framer-motion": "^10.16.16",
