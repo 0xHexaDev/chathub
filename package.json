@@ -104,7 +104,7 @@
     "tailwind-merge": "^2.1.0",
     "turndown": "^7.1.2",
     "unified": "^10.1.2",
-    "use-stick-to-bottom": "^1.0.39",
+    "use-stick-to-bottom": "^1.1.1",
     "uuid": "^9.0.1",
     "webextension-polyfill": "^0.10.0",
     "websocket-as-promised": "^2.0.1"
