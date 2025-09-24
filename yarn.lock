@@ -450,10 +450,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@epic-web/cachified@npm:^4.0.0":
-  version: 4.0.0
-  resolution: "@epic-web/cachified@npm:4.0.0"
-  checksum: 9cda35da59fc46fcaee3f3427efd74654a4d294c5d4035b609a761165896bae4707beef828a12d083651eda67107f20333ad43fcdea7618e35636662d576783a
+"@epic-web/cachified@npm:^5.6.0":
+  version: 5.6.0
+  resolution: "@epic-web/cachified@npm:5.6.0"
+  checksum: fba67060c25af7d94a600ca8f99a9c29112ae823bf6ea0c9c722387beefeecd9d9ed8e23a6198eb523f9f89cd07ab28013c392258c34f82c1225cf2615f66763
   languageName: node
   linkType: hard
 
@@ -2320,7 +2320,7 @@ __metadata:
   resolution: "chathub-extension@workspace:."
   dependencies:
     "@crxjs/vite-plugin": "npm:2.0.0-beta.21"
-    "@epic-web/cachified": "npm:^4.0.0"
+    "@epic-web/cachified": "npm:^5.6.0"
     "@floating-ui/react": "npm:^0.26.4"
     "@google/generative-ai": "npm:^0.1.3"
     "@headlessui/react": "npm:^1.7.17"
